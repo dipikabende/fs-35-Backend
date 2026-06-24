@@ -1,0 +1,15 @@
+
+ger .hai to ye ak object hai axios.post(url,data) ye  data hi backend se aata hai
+post req all time body accept krti hai
+
+Receive = Data lena (post ,create data)
+Fetch = Data lana(get read data)
+
+
+
+steps how to make api
+1.make a folder
+2.create a server
+3.after that to connect the database
+4.folder model and make schema and models 
+5. than go to server and make a api
